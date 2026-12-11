@@ -61,5 +61,3 @@ Other generated files:
 - `tickets.csv`: synthetic support tickets and categories.
 - `help_center.json`: 18 synthetic policy documents.
 - `golden_set.json`: 16 retrieval evaluation questions and expected policy IDs.
-
-## Reproducibility and academic integrity

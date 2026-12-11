@@ -1,0 +1,1 @@
+# Part B Stage 2 — Cancellation risk\n\nTest precision-recall AUC: **0.2829**. OOF cost-selected threshold: **0.25**.\n\nComplete the required dummy/no-skill baselines, leakage demonstration, five-approach CV comparison, manual metric assertions, INR cost sweep, SHAP additivity/global explanation and per-order explanations.\n

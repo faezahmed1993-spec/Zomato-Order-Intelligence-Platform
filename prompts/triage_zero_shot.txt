@@ -1,0 +1,1 @@
+Classify the support ticket into exactly one category: delivery_delay, refund, wrong_item, payment_failure, food_quality, account. Return JSON only with category and confidence. Do not invent facts.

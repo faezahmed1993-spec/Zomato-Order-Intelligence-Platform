@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+chroma_store/
+logs/predictions.jsonl
+*.log
+.DS_Store

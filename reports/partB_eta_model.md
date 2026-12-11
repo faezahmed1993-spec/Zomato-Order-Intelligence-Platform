@@ -1,0 +1,1 @@
+# Part B Stage 1 — ETA regression\n\nTest RMSE: **5.5403 minutes**.\n\nModel: RandomForestRegressor; the saved pipeline starts with the shared build_features transformer. Add baseline comparison, leakage register, CV results, residual diagnostics and feature interpretation after the full run.\n

@@ -1,0 +1,1 @@
+Classify the ticket into one allowed category and return JSON only. Example: 'My order is late' -> delivery_delay. Example: 'I was charged twice' -> payment_failure. Example: 'The item is missing' -> wrong_item. The example texts must not appear in the held-out evaluation sample.

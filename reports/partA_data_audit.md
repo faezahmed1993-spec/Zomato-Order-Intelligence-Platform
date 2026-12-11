@@ -84,16 +84,3 @@ Degrees of freedom: 2
 p-value: 1.57349e-24
 
 Interpretation: Cancellation status is significantly associated with weather conditions at the 5% significance level.
-
-## 7. Overall findings
-
-- Data cleaning removed duplicate records and standardised data types.
-- Median and mode imputation were used for missing values.
-- IQR analysis identified potential extreme observations.
-- Delivery time varied significantly across weather conditions.
-- Delivery distance showed a strong positive association with delivery time.
-- Cancellation status was significantly associated with weather conditions.
-
-## 8. Methodological limitations
-
-The IQR method identifies statistical extremes rather than proving data errors. The hypothesis tests identify associations and group differences; they do not establish causal relationships. Results are based on the supplied dataset.
